@@ -1,30 +1,3 @@
-﻿/*using CRUD_Project.Data;
-using CRUD_Project.Models;
-using System.Data;
-
-namespace CRUD_Project
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
-            using (AppDbContext db = new()) {
-                var e = new Employee() { FName = "Ziad", LName = "Ahmed", Age = 21}; 
-                var d = new Department() { Name = "CS", Id = 10};
-                db.Departments.Add(d);
-             db.Employees.Add(e);
-                d.Employees.Add(e);
-                db.SaveChanges();
-
-                db.SaveChanges();
-                var res = db.Departments.ToList();
-                foreach (var item in res) { Console.WriteLine(item.Id); }
-            
-            
-            }
-        }
-    }
-}*/
 using CRUD_Project.Data;
 using CRUD_Project.Models;
 using CRUD_Project.Services;
